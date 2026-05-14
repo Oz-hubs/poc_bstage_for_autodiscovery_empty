@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "poc_bstage_for_autodiscovery_from_empty"
+  description: "repository created from scratch to test autodiscovery"
+spec:
+  type: service
+  owner: "user:default/guest"
+  lifecycle: experimental
